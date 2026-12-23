@@ -1,16 +1,3 @@
-#!/usr/bin/env python3
-"""Send personalised emails one by one from a contacts file.
-
-Run:   python app.py
-
-It asks you for:
-  1. the path to your contacts file (CSV with columns: email, name, company)
-  2. your sender email and Gmail app password
-  3. a final 'yes' before anything is sent
-
-In the subject and body (from email_template.txt), [name] becomes the person's
-name and [company name] becomes their company.
-"""
 
 import csv
 import getpass
