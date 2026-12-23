@@ -1,0 +1,5 @@
+sent_log.csv
+contacts*.csv
+*.xlsx
+__pycache__/
+*.pyc
