@@ -1,21 +1,7 @@
-Subject: [company_name] X Oneport: A partnership to make shipping code more secure
-
+Subject: add your subject
 Hi [name],
 
-I noticed that [company_name] builds software products for clients.
-
-I'm building a security layer for AI coding agents that inspects their proposed actions before execution and blocks operations that violate defined security policies, Oneport.
-
-As development teams increasingly rely on AI agents, I believe there's an important question: how do you ensure these agents don't make dangerous changes to a client's codebase?
-
-We're working on solving exactly this problem.
-
-I'd love to understand how your engineering team currently handles AI agent security and explore whether this could be useful for your development workflow.
-
-www.oneport.co.in
-
-Would you be open to a quick 15-minute conversation?
-https://calendly.com/bitandutta6345/founder-call
+YOUR BODY BLAH BLAH BLAH
 
 Best,
 Bitan
